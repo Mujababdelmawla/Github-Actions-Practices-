@@ -1,5 +1,7 @@
-name: First workflow 
-on: push 
+name: First workflow
+
+on: push
+
 jobs:
   job-01:
     runs-on: ubuntu-latest
@@ -9,7 +11,6 @@ jobs:
 
       - name: step-02
         run: echo "Hello from step 02"
-
 
   job-02:
     runs-on: ubuntu-latest
